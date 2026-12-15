@@ -33,49 +33,31 @@ Email address: r.{last-name}@fz-juelich.de
 
 ### Publications
 
+A few selected ones, check Google Scholar for a comprehensive list.
+
+- **Higher-Order Hit-&-Run Samplers for Linearly Constrained Densities** <br>
+  RD Paul, A Stratmann JF Jadebeck, M Beyß, H Scharr, D Rügamer, K Nöh <br>
+  *Conference on Uncertainty in Artificial Intelligence (UAI), 2026* <br>
+  [[pdf]](https://proceedings.mlr.press/v337/paul26a.html) 
+  
+- **1LoRA: Summation Compression for Very Low-Rank Adaptation** <br>
+  A Quercia Z Cao, A Bangun, RD Paul, A Morrison, I Assent, H Scharr <br>
+  *Winter Conference on Applications of COmputer Vision (WACV), 2026* <br>
+  [[pdf]](https://ieeexplore.ieee.org/document/11492476) 
+  
 - **How To Make Your Cell Tracker Say "I dunno!"** <br>
   RD Paul, J Seiffarth, D Rügamer, H Scharr, K Nöh <br>
   *International Conference on Computer Vision (ICCV), 2025* <br>
-  [[pdf]](https://arxiv.org/abs/2503.09244) 
+  [[pdf]](https://openaccess.thecvf.com/content/ICCV2025/html/Paul_How_To_Make_Your_Cell_Tracker_Say_I_dunno_ICCV_2025_paper.html) 
   
 - **Tracking one-in-a-million: Large-scale benchmark for microbial single-cell tracking with experiment-aware robustness metrics** <br>
   J Seiffarth, L Blöbaum, RD Paul, N Friederich, AJ Yamachui Sitcheu, R Mikut, H Scharr, A Grünberger, K Nöh <br>
   *9th Workshop for BioImage Computing @ ECCV, 2024* <br>
   [[pdf]](https://arxiv.org/abs/2411.00552) [[data]](https://zenodo.org/records/7260137)
   
-- **Parameter-efficient Bayesian Neural Networks for Uncertainty-aware Depth Estimation** <br>
-  RD Paul, A Quercia, V Fortuin, H Scharr, K Nöh <br>
-  *Extended Abstract at 3rd Workshop on Uncertainty Quantification for Computer Vision @ ECCV, 2024* <br>
-  [[pdf]](https://arxiv.org/abs/2409.17085)
-  
-- **Robust Approximate Characterization of Single-Cell Heterogeneity in Microbial Growth** <br>
-  RD Paul, J Seiffarth, H Scharr, K Nöh <br>
-  *21st International Symposium on Biomedical Imaging (ISBI 2024), 2024* <br>
-  [[pdf]](https://arxiv.org/abs/2408.04501) [[code]](https://jugit.fz-juelich.de/ias-8/multi-stage-growth)
-  
 - **hopsy - a methods marketplace for convex polytope sampling in Python** <br>
   RD Paul, JF Jadebeck, A Stratmann, W Wiechert, K Nöh <br>
   *Bioinformatics, 2024* <br>
   [[pdf]](https://doi.org/10.1093/bioinformatics/btae430) [[code]](https://github.com/modsim/hopsy)
- 
-- **Optimization of Advanced Markov Chain Monte Carlo Methods with Applications to Biological Systems** <br>
-  RD Paul <br>
-  *Master's thesis, Forschungszentrum Jülich GmbH & University of Vienna, 2022* <br>
-  [[pdf]](https://utheses.univie.ac.at/detail/63903/#) [[code]](https://github.com/ripaul/mscthesis)
- 
-- **Dynamic Matching Algorithms in Practice** <br>
-  M Henzinger, S Khan, RD Paul, C Schulz <br>
-  *28th Annual European Symposium on Algorithms (ESA 2020), 2020* <br>
-  [[pdf]](https://arxiv.org/abs/2004.09099) [[code]](https://github.com/DynGraphLab/DynMatch)
-
-- **Engineering Algorithms for Fully Dynamic Maximal Matching** <br>
-  RD Paul <br>
-  *Bachelor's thesis, University of Vienna, 2018.* <br>
-  [[pdf]](misc/bsc.pdf) [[code]](https://github.com/DynGraphLab/DynMatch)
-
-### Software
-
-- [hopsy](https://modsim.github.io/hopsy/) - **H**ighly **o**ptimized **p**olytope **s**ampling Toolbox in P**y**thon
-- [sdre](https://pypi.org/project/sdre/) - **S**tochastic **d**ivision **r**ate **e**stimation
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9f5a063379c24716aa34d966d6e938bc"}'></script><!-- End Cloudflare Web Analytics -->
